@@ -66,6 +66,9 @@
     .paper-figure{display:grid;place-items:center;min-height:112px;aspect-ratio:1.92;overflow:hidden;background:var(--figure);border:1px solid var(--line);border-radius:5px}
     .paper-figure img{display:block;width:100%;height:100%;object-fit:contain;padding:5px}
     .paper-figure span{font-size:15px;color:#365474;font-weight:650;display:none}
+    .text-figure{background:var(--soft);text-align:center;padding:12px}
+    .paper-figure.text-figure span{display:block;color:var(--navy);font-size:20px;letter-spacing:-.3px}
+    .text-figure small{display:block;font-size:10px;font-weight:400;color:var(--muted);letter-spacing:0;margin-top:5px}
     .venue{color:var(--venue);font-size:13px;font-weight:700;margin-bottom:4px}
     .pub-list h3{color:var(--ink);font-size:15.5px;font-weight:650;line-height:1.45;margin:0 0 5px}
     .pub-list h3 a{color:inherit}
@@ -149,9 +152,11 @@
     <section class="section" id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">News</h2>
       <ul class="news-list">
-        <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.32780">C3H</a>, our first-author paper accepted at <strong>NeurIPS 2026</strong>, is now on arXiv.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.32780">C3H</a> (first author), accepted at <strong>NeurIPS 2026</strong>, is now available on arXiv.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span><a href="https://arxiv.org/abs/2609.38270">VirusCascade</a> was accepted at <strong>NDSS 2027</strong>.</span></li>
-        <li><time datetime="2026-07">Jul 2026</time><span><a href="https://proceedings.mlr.press/v306/guan26b.html">VENOMREC</a>, our first-author paper at <strong>ICML 2026</strong>.</span></li>
+        <li><time datetime="2026-08">Aug 2026</time><span>Our new preprint, <a href="https://arxiv.org/abs/2608.06862">SynChain</a>, is available on arXiv.</span></li>
+        <li><time datetime="2026-07">Jul 2026</time><span><a href="https://proceedings.mlr.press/v306/guan26b.html">VENOMREC</a> (first author) was published at <strong>ICML 2026</strong>.</span></li>
+        <li><time datetime="2026-06">Jun 2026</time><span><a href="https://arxiv.org/abs/2511.13248">DualTAP</a> was accepted at <strong>ECCV 2026</strong>.</span></li>
       </ul>
     </section>
     <div class="section history">
@@ -177,7 +182,7 @@
         <h2 id="pub-heading">Selected Publications</h2>
         <a href="https://scholar.google.com/citations?user=cMJEfBsAAAAJ&amp;hl=en">Full list on Google Scholar &rarr;</a>
       </div>
-      <!-- First-author work first. Thumbnails show figures from our published papers. C3H and VirusCascade images currently reference coauthor Yurong Hao's public project assets. -->
+      <!-- Publications ordered by author position, then by recency for equal positions. The SynChain thumbnail is a text placeholder until a verified paper figure is available. -->
       <ol class="pub-list">
         <li>
           <a class="paper-figure" href="https://openreview.net/forum?id=QEtoKLRzjN" aria-label="Read C3H"><img src="https://yuronghaoa.github.io/yuronghaoA/assets/papers/C3H.png" alt="C3H paper figure" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span>C3H</span></a>
@@ -207,6 +212,26 @@
             <p class="authors">Yurong Hao, Wen Zhou, <strong>Guowei Guan</strong>, Tiantong Wu, Fuyao Zhang, Wei Yang Bryan Lim</p>
             <p class="summary">Studying security risks arising from collaborative reflection in recommender agents.</p>
             <div class="paper-links"><a href="https://arxiv.org/abs/2609.38270">Paper</a></div>
+          </article>
+        </li>
+        <li>
+          <a class="paper-figure" href="https://arxiv.org/abs/2511.13248" aria-label="Read DualTAP"><img src="https://yuronghaoa.github.io/yuronghaoA/assets/papers/DualTAP.png" alt="DualTAP paper figure" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span>DualTAP</span></a>
+          <article>
+            <div class="venue">ECCV 2026</div>
+            <h3><a href="https://arxiv.org/abs/2511.13248">DualTAP: A Dual-Task Adversarial Protector for Mobile MLLM Agents</a></h3>
+            <p class="authors">Fuyao Zhang, Jiaming Zhang, Che Wang, Xiongtao Sun, Yurong Hao, <strong>Guowei Guan</strong>, Wenjie Li, Longtao Huang, Wei Yang Bryan Lim</p>
+            <p class="summary">Protecting sensitive information in mobile-agent screenshots while preserving task utility.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2511.13248">Paper</a><a href="https://github.com/fyzhang1/DualTAP">Code</a></div>
+          </article>
+        </li>
+        <li>
+          <a class="paper-figure text-figure" href="https://arxiv.org/abs/2608.06862" aria-label="Read SynChain"><span>SynChain<small>Computer-use agent security</small></span></a>
+          <article>
+            <div class="venue">arXiv 2026 &middot; Preprint</div>
+            <h3><a href="https://arxiv.org/abs/2608.06862">SynChain: Inducing Computer-Use Agent Systems to Construct Their Own Attack Chains</a></h3>
+            <p class="authors">Fuyao Zhang, Jiaming Zhang, Che Wang, Boyang Chen, Yurong Hao, Xiongtao Sun, <strong>Guowei Guan</strong>, Blaise Delattre, Yang Cao, Wei Yang Bryan Lim</p>
+            <p class="summary">Investigating persistent security risks in computer-use agents across workflows.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2608.06862">Paper</a></div>
           </article>
         </li>
       </ol>
