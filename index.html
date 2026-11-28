@@ -3,329 +3,222 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Guowei Guan — Ph.D. student at Nanyang Technological University. Research in AI security and multimodal intelligence.">
+  <meta name="description" content="Guowei Guan, PhD student at Nanyang Technological University, researching AI security and multimodal intelligence.">
   <meta name="theme-color" content="#ffffff">
-  <title>Guowei Guan</title>
-  <script>
-    // Apply a previously selected theme before rendering.
-    try {
-      if (localStorage.getItem("homepage-theme") === "dark") {
-        document.documentElement.dataset.theme = "dark";
-      }
-    } catch (_) {}
-  </script>
+  <title>Guowei Guan | Academic Homepage</title>
+  <script>try{if(localStorage.getItem("homepage-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
   <style>
-    :root {
-      color-scheme: light;
-      --background: #ffffff;
-      --text: #292929;
-      --heading: #202020;
-      --muted: #656565;
-      --accent: #a01683;
-      --border: #e6e6e6;
-      --soft: #f5f5f5;
-      --shadow: 0 4px 15px rgba(0, 0, 0, .12);
+    :root{color-scheme:light;--bg:#fff;--ink:#20252b;--muted:#646e78;--navy:#173b59;--link:#215e90;--line:#e1e5e9;--soft:#f5f7f9;--figure:#fff;--venue:#a13c2d;--hover:#eef3f7}
+    :root[data-theme="dark"]{color-scheme:dark;--bg:#181c21;--ink:#e8edf2;--muted:#aeb7c1;--navy:#e4edf5;--link:#93c6f1;--line:#343d47;--soft:#232a32;--figure:#fff;--venue:#f4b1a3;--hover:#283543}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth;scroll-padding-top:78px}
+    body{margin:0;background:var(--bg);color:var(--ink);font:15.5px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+    a{color:var(--link);text-decoration:none;text-underline-offset:3px}
+    a:hover{text-decoration:underline}
+    a:focus-visible,button:focus-visible{outline:2px solid var(--link);outline-offset:4px}
+    button{font:inherit}
+    .wrap{width:min(1040px,calc(100% - 64px));margin-inline:auto}
+    .site-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+    .top-nav{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:24px}
+    .brand{font-size:16px;font-weight:700;letter-spacing:-.25px;color:var(--navy);white-space:nowrap}
+    .nav-links{display:flex;align-items:center;gap:25px}
+    .nav-links a{font-size:13px;font-weight:500;color:var(--muted)}
+    .nav-links a:hover{color:var(--link)}
+    .theme-toggle{display:grid;place-items:center;width:30px;height:30px;border:0;border-radius:4px;background:none;color:var(--muted);cursor:pointer}
+    .theme-toggle:hover{background:var(--soft)}
+    .theme-toggle svg{width:18px;height:18px}
+    .sun,[data-theme="dark"] .moon{display:none}
+    [data-theme="dark"] .sun{display:block}
+    main{padding-top:46px}
+    .intro{display:grid;grid-template-columns:186px minmax(0,1fr);gap:37px;align-items:start;padding-bottom:29px}
+    .portrait{width:186px;aspect-ratio:1;position:relative;display:grid;place-items:center;background:var(--soft);border-radius:8px;overflow:hidden;font-size:38px;color:var(--muted);border:1px solid var(--line)}
+    .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+    .identity{min-width:0}
+    h1{color:var(--navy);font-size:clamp(35px,5vw,46px);line-height:1.08;font-weight:730;letter-spacing:-1.5px;margin:0 0 9px}
+    .position{margin:0;font-size:16px;font-weight:500;line-height:1.5}
+    .affiliation{margin:3px 0 0;color:var(--muted);font-size:14px}
+    .profiles{display:flex;flex-wrap:wrap;align-items:center;gap:7px 19px;margin:14px 0 20px}
+    .profiles a{display:inline-flex;align-items:center;gap:6px;font-size:13.5px;font-weight:600}
+    .profiles svg{width:16px;height:16px;fill:currentColor;flex-shrink:0}
+    h2{color:var(--navy);font-size:23px;font-weight:650;letter-spacing:-.45px;line-height:1.3;margin:0 0 13px}
+    .about h2{font-size:18px;margin-bottom:7px}
+    .about p{margin:0 0 9px;line-height:1.65}
+    .about p:last-child{margin:0}
+    .section{border-top:1px solid var(--line);padding:24px 0 27px}
+    .section-header{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:3px}
+    .section-header a{font-size:13px}
+    .news-list,.history-list,.pub-list{list-style:none;margin:0;padding:0}
+    .news-list li{display:grid;grid-template-columns:94px minmax(0,1fr);gap:17px;align-items:baseline;padding:6px 0}
+    .news-list time{color:var(--muted);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+    .news-list strong{color:var(--navy);font-weight:650}
+    .history{display:grid;grid-template-columns:1.15fr 1fr;gap:46px}
+    .history-list li{display:grid;grid-template-columns:62px minmax(0,1fr);align-items:center;gap:12px;min-height:53px;padding:6px 0}
+    .logo{width:62px;height:39px;display:grid;place-items:center;border-radius:4px;background:var(--figure);overflow:hidden}
+    .logo img{width:100%;height:100%;object-fit:contain;padding:3px}
+    .logo .fallback{font-size:11px;color:#304660;font-weight:650}
+    .logo.has-image{position:relative}
+    .logo.has-image img{position:absolute;inset:0;background:#fff}
+    .history h3{font-size:14px;font-weight:650;margin:0 0 2px;line-height:1.35}
+    .history h3 a{color:var(--ink)}
+    .history p{font-size:12.5px;color:var(--muted);margin:0;line-height:1.45}
+    .pub-list li{display:grid;grid-template-columns:220px minmax(0,1fr);gap:23px;align-items:center;padding:19px 0}
+    .pub-list li+li{border-top:1px solid var(--line)}
+    .paper-figure{display:grid;place-items:center;min-height:112px;aspect-ratio:1.92;overflow:hidden;background:var(--figure);border:1px solid var(--line);border-radius:5px}
+    .paper-figure img{display:block;width:100%;height:100%;object-fit:contain;padding:5px}
+    .paper-figure span{font-size:15px;color:#365474;font-weight:650;display:none}
+    .venue{color:var(--venue);font-size:13px;font-weight:700;margin-bottom:4px}
+    .pub-list h3{color:var(--ink);font-size:15.5px;font-weight:650;line-height:1.45;margin:0 0 5px}
+    .pub-list h3 a{color:inherit}
+    .authors{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 7px}
+    .authors strong{color:var(--ink);font-weight:700}
+    .summary{font-size:13px;line-height:1.55;margin:0 0 8px;color:var(--muted)}
+    .paper-links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;font-weight:600}
+    footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;padding:18px 0 26px;display:flex;justify-content:space-between;gap:14px}
+    @media(max-width:760px){
+      .wrap{width:calc(100% - 36px)}
+      .nav-links{gap:14px}
+      .nav-links a{font-size:12px}
+      .nav-links .optional{display:none}
+      main{padding-top:30px}
+      .intro{grid-template-columns:140px minmax(0,1fr);gap:22px}
+      .portrait{width:140px}
+      .history{gap:24px}
+      .pub-list li{grid-template-columns:155px minmax(0,1fr);gap:17px}
+      .paper-figure{min-height:80px}
     }
-    :root[data-theme="dark"] {
-      color-scheme: dark;
-      --background: #1c1c1d;
-      --text: #dedede;
-      --heading: #f3f3f3;
-      --muted: #b6b6b6;
-      --accent: #eaa0dc;
-      --border: #3c3c3e;
-      --soft: #29292b;
-      --shadow: 0 4px 15px rgba(0, 0, 0, .32);
+    @media(max-width:520px){
+      .top-nav{min-height:56px;gap:10px}
+      .brand{font-size:14px}
+      .nav-links{gap:11px}
+      .intro{grid-template-columns:1fr;gap:19px}
+      .portrait{width:146px}
+      h1{font-size:36px}
+      .profiles{margin-bottom:17px}
+      .history{grid-template-columns:1fr;gap:22px}
+      .history-list li{min-height:48px}
+      .news-list li{grid-template-columns:75px minmax(0,1fr);gap:10px}
+      .news-list time{font-size:12px}
+      .pub-list li{grid-template-columns:1fr;gap:12px}
+      .paper-figure{width:min(100%,270px);min-height:0}
+      .section{padding:20px 0 24px}
+      footer{flex-wrap:wrap}
     }
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
-    body {
-      margin: 0;
-      background: var(--background);
-      color: var(--text);
-      font: 16px/1.72 -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
-      -webkit-font-smoothing: antialiased;
-      display: flex;
-      flex-direction: column;
-      min-height: 100vh;
-    }
-    a { color: var(--accent); text-decoration: none; text-underline-offset: 3px; }
-    a:hover { text-decoration: underline; }
-    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
-    button { font: inherit; }
-    .container { width: min(960px, calc(100% - 56px)); margin: 0 auto; }
-    .site-header {
-      background: var(--background);
-      border-bottom: 1px solid var(--border);
-      position: sticky;
-      top: 0;
-      z-index: 5;
-    }
-    .nav {
-      min-height: 64px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 22px;
-    }
-    .brand { color: var(--heading); font-size: 17px; font-weight: 400; white-space: nowrap; }
-    .brand strong { font-weight: 700; }
-    .nav-links { display: flex; align-items: center; gap: 20px; }
-    .nav-links a { color: var(--text); font-size: 14px; }
-    .nav-links a[aria-current="page"] { color: var(--accent); font-weight: 600; }
-    .theme-toggle {
-      display: grid; place-items: center;
-      width: 30px; height: 34px; padding: 0;
-      border: 0; background: transparent; color: var(--heading);
-      cursor: pointer; border-radius: 4px;
-    }
-    .theme-toggle:hover { background: var(--soft); }
-    .theme-toggle svg { width: 18px; height: 18px; }
-    .theme-toggle .sun { display: none; }
-    [data-theme="dark"] .theme-toggle .sun { display: block; }
-    [data-theme="dark"] .theme-toggle .moon { display: none; }
-    main { flex: 1; padding: 52px 0 0; }
-    .page-title {
-      font-size: clamp(38px, 6vw, 52px);
-      font-weight: 300; letter-spacing: -1.5px;
-      line-height: 1.15; color: var(--heading); margin: 0 0 12px;
-    }
-    .page-title strong { font-weight: 700; }
-    .subtitle { color: var(--muted); margin: 0; font-size: 16px; line-height: 1.6; }
-    .subtitle a { color: var(--accent); }
-    .intro-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1fr) 240px;
-      gap: 46px;
-      align-items: start;
-      margin-top: 31px;
-    }
-    h2 { font-size: 29px; color: var(--heading); font-weight: 400; letter-spacing: -.5px; line-height: 1.3; margin: 0 0 17px; }
-    p { margin: 0 0 18px; }
-    .bio p:last-child { margin-bottom: 0; }
-    .profile { margin: 0; }
-    .portrait {
-      position: relative; overflow: hidden; display: grid; place-items: center;
-      aspect-ratio: 1; width: 100%; border-radius: 5px; background: var(--soft);
-      box-shadow: var(--shadow); font-size: 50px; color: var(--muted);
-    }
-    .portrait img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-    .profile figcaption { font-size: 13px; line-height: 1.65; margin-top: 15px; color: var(--muted); }
-    .profile figcaption strong { color: var(--heading); font-weight: 600; }
-    .social { padding: 19px 0 0; display: flex; align-items: center; justify-content: flex-start; gap: 12px 22px; flex-wrap: wrap; }
-    .social a { font-weight: 500; }
-    .homepage-section { margin-top: 38px; padding-top: 27px; border-top: 1px solid var(--border); }
-    .homepage-section h2 { margin-bottom: 20px; }
-    .news-list, .history-list, .publication-list { list-style: none; padding: 0; margin: 0; }
-    .news-list li { display: grid; grid-template-columns: 105px minmax(0, 1fr); gap: 16px; padding: 7px 0; line-height: 1.6; }
-    .news-list time { color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; padding-top: 2px; }
-    .history-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 24px; padding: 10px 0; }
-    .history-list li + li { border-top: 1px solid var(--border); }
-    .history-list h3 { font-size: 16px; font-weight: 600; margin: 0 0 2px; line-height: 1.5; color: var(--heading); }
-    .history-list p { color: var(--muted); font-size: 14px; margin: 0; line-height: 1.55; }
-    .history-list .period { font-size: 14px; text-align: right; color: var(--muted); white-space: nowrap; }
-    .section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 10px 20px; flex-wrap: wrap; }
-    .section-heading > a { font-size: 14px; }
-    .publication-list li { display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 20px; padding: 16px 0 19px; }
-    .publication-list li + li { border-top: 1px solid var(--border); }
-    .publication-list .venue { color: var(--accent); font-weight: 650; font-size: 14px; line-height: 1.5; padding-top: 3px; }
-    .publication-list .venue small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
-    .publication-list h3 { margin: 0 0 5px; line-height: 1.45; font-size: 16px; font-weight: 600; color: var(--heading); }
-    .publication-list h3 a { color: inherit; }
-    .publication-list .authors { margin: 0 0 8px; font-size: 14px; color: var(--muted); line-height: 1.55; }
-    .publication-list .authors strong { color: var(--heading); }
-    .paper-links { display: flex; flex-wrap: wrap; gap: 7px 13px; font-size: 13px; }
-    .paper-links a { border: 1px solid var(--border); padding: 2px 9px; border-radius: 3px; line-height: 1.5; }
-    .paper-links a:hover { border-color: var(--accent); text-decoration: none; }
-    .publication-list { margin-bottom: 40px; }
-    .social a { display: inline-flex; align-items: center; gap: 7px; color: var(--heading); font-size: 14px; }
-    .social a:hover { color: var(--accent); text-decoration: none; }
-    .social svg { width: 21px; height: 21px; fill: currentColor; }
-    footer { border-top: 1px solid var(--border); padding: 16px 0; color: var(--muted); text-align: center; font-size: 12px; }
-    @media (max-width: 700px) {
-      .container { width: calc(100% - 40px); }
-      .nav { min-height: 58px; gap: 12px; }
-      .nav-links { gap: 15px; }
-      .nav-links .wide-nav { display: none; }
-      main { padding-top: 35px; }
-      .intro-grid { grid-template-columns: minmax(0, 1fr) 175px; gap: 25px; }
-      .page-title { font-size: 42px; }
-    }
-    @media (max-width: 530px) {
-      .intro-grid { display: flex; flex-direction: column-reverse; gap: 29px; margin-top: 25px; }
-      .profile { width: min(205px, 100%); align-self: center; }
-      .profile figcaption { text-align: center; }
-      .nav-links { gap: 12px; }
-      .nav-links a { font-size: 12px; }
-      .brand { font-size: 14px; }
-      .news-list li { grid-template-columns: 77px minmax(0, 1fr); gap: 9px; }
-      .news-list time { font-size: 12px; }
-      .history-list li { column-gap: 10px; }
-      .history-list .period { font-size: 12px; white-space: normal; }
-      .publication-list li { grid-template-columns: 1fr; gap: 4px; }
-      .publication-list .venue small { display: inline; margin-left: 5px; }
-      .homepage-section { margin-top: 30px; padding-top: 23px; }
-      .subtitle { font-size: 15px; }
-      h2 { font-size: 27px; }
-      .social { padding-top: 16px; gap: 10px 15px; }
-      .social a { font-size: 13px; }
-      .social svg { width: 18px; height: 18px; }
-    }
-    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
   </style>
 </head>
 <body>
   <header class="site-header">
-    <nav class="container nav" aria-label="Main navigation">
-      <a class="brand" href="./"><strong>Guowei</strong> Guan</a>
+    <nav class="wrap top-nav" aria-label="Main navigation">
+      <a href="./" class="brand">Guowei Guan</a>
       <div class="nav-links">
-        <a href="#about" aria-current="page">about</a>
-        <a href="#news">news</a>
-        <a class="wide-nav" href="#education">education</a>
-        <a class="wide-nav" href="#experience">experience</a>
-        <a href="#publications">publications</a>
-        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Toggle light/dark mode">
-          <svg class="moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.9 14.7A8.9 8.9 0 0 1 9.3 3.1a9 9 0 1 0 11.6 11.6Z"/></svg>
-          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        <a class="optional" href="#about">About</a>
+        <a href="#news">News</a>
+        <a class="optional" href="#education">Education</a>
+        <a class="optional" href="#experience">Experience</a>
+        <a href="#publications">Publications</a>
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" aria-hidden="true"><path d="M20.9 14.7A8.9 8.9 0 0 1 9.3 3.1a9 9 0 1 0 11.6 11.6Z"/></svg>
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
         </button>
       </div>
     </nav>
   </header>
-
-  <main class="container">
-    <header>
-      <h1 class="page-title"><strong>Guowei</strong> Guan</h1>
-      <p class="subtitle">Ph.D. Student at <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a> (NTU)</p>
-      <p class="subtitle">AI Security &middot; Multimodal Intelligence</p>
-    </header>
-
-    <div class="intro-grid">
-      <section class="bio" id="about" aria-labelledby="about-heading">
-        <h2 id="about-heading">About me</h2>
-        <p>I am a Ph.D. student at Nanyang Technological University (NTU), advised by Prof. Wei Yang Bryan Lim. Before joining NTU, I received my master's degree from the <a href="https://www.ubc.ca/">University of British Columbia</a> and my bachelor's degree from <a href="https://www.imperial.ac.uk/">Imperial College London</a>.</p>
-        <p>I study <strong>AI security</strong>, with a focus on multimodal large language models and recommender systems. My research explores how these systems can be manipulated and how to make them more secure.</p>
-        <p>My recent work includes <a href="https://proceedings.mlr.press/v306/guan26b.html">VENOMREC (ICML 2026)</a> and <a href="https://openreview.net/forum?id=QEtoKLRzjN">C3H (NeurIPS 2026)</a>.</p>
-        <nav class="social" aria-label="Academic profiles">
-          <!-- Add confirmed academic email and CV links when provided. -->
-          <a href="https://github.com/GuoweiGuan666">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.06c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1.01 1.72 2.64 1.22 3.29.93.1-.73.4-1.22.71-1.5-2.49-.28-5.1-1.25-5.1-5.54 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.62 1.54.23 2.68.12 2.96.72.78 1.16 1.78 1.16 3 0 4.3-2.62 5.25-5.12 5.53.4.35.76 1.03.76 2.08v3.05c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
-            GitHub
-          </a>
-          <a href="https://scholar.google.com/citations?user=cMJEfBsAAAAJ&amp;hl=en">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 0 9l12 7 12-7-12-7ZM4 13v5l8 4 8-4v-5l-8 4.7L4 13Z"/></svg>
-            Google Scholar
-          </a>
-          <a href="https://www.linkedin.com/in/guowei-guan-ba8707133/">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 2H3.5A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9h3Zm-1.5-11.4a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.2c0-1.3-.5-2.1-1.6-2.1s-1.9.8-1.9 2.1V19h-3V9h2.9v1.4a3.4 3.4 0 0 1 3-1.6c2.3 0 3.6 1.4 3.6 4.3Z"/></svg>
-            LinkedIn
-          </a>
+  <main class="wrap">
+    <header class="intro">
+      <div class="portrait">
+        <span aria-hidden="true">GG</span>
+        <!-- Replace the public GitHub avatar with an owner-approved portrait when available. -->
+        <img src="https://avatars.githubusercontent.com/u/34152915?v=4" alt="Guowei Guan's profile picture" width="186" height="186" onerror="this.hidden=true">
+      </div>
+      <div class="identity">
+        <h1>Guowei Guan</h1>
+        <p class="position">Ph.D. Student, <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></p>
+        <p class="affiliation">College of Computing and Data Science &middot; Singapore</p>
+        <nav class="profiles" aria-label="Academic profiles">
+          <a href="https://scholar.google.com/citations?user=cMJEfBsAAAAJ&amp;hl=en"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 0 9l12 7 12-7-12-7ZM4 13v5l8 4 8-4v-5l-8 4.7L4 13Z"/></svg>Google Scholar</a>
+          <a href="https://github.com/GuoweiGuan666"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.06c-3.12.68-3.78-1.32-3.78-1.32-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1.01 1.72 2.64 1.22 3.29.93.1-.73.4-1.22.71-1.5-2.49-.28-5.1-1.25-5.1-5.54 0-1.22.44-2.22 1.16-3-.12-.28-.5-1.42.11-2.96 0 0 .95-.3 3.08 1.15a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.07-1.15 3.07-1.15.62 1.54.23 2.68.12 2.96.72.78 1.16 1.78 1.16 3 0 4.3-2.62 5.25-5.12 5.53.4.35.76 1.03.76 2.08v3.05c0 .3.2.65.77.54A11.2 11.2 0 0 0 12 .8Z"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/guowei-guan-ba8707133/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 2H3.5A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9h3Zm-1.5-11.4a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.2c0-1.3-.5-2.1-1.6-2.1s-1.9.8-1.9 2.1V19h-3V9h2.9v1.4a3.4 3.4 0 0 1 3-1.6c2.3 0 3.6 1.4 3.6 4.3Z"/></svg>LinkedIn</a>
         </nav>
-      </section>
-      <figure class="profile">
-        <!-- Replace the current public GitHub avatar with an approved personal photo later. -->
-        <div class="portrait">
-          <span aria-hidden="true">GG</span>
-          <img src="https://avatars.githubusercontent.com/u/34152915?v=4" alt="Guowei Guan's GitHub profile picture" width="240" height="240" onerror="this.style.display='none'">
-        </div>
-        <figcaption><strong>College of Computing and Data Science</strong><br>Nanyang Technological University<br>Singapore</figcaption>
-      </figure>
-    </div>
-
-    <!-- News: newest first. Dates describe the public announcement or publication. -->
-    <section class="homepage-section" id="news" aria-labelledby="news-heading">
+        <section class="about" id="about" aria-labelledby="about-heading">
+          <h2 id="about-heading">About Me</h2>
+          <p>I am a Ph.D. student at NTU, advised by Prof. Wei Yang Bryan Lim. My research focuses on <strong>AI security and trustworthy multimodal intelligence</strong>, particularly the vulnerabilities and robustness of multimodal LLMs and recommender systems.</p>
+          <p>Previously, I studied at the University of British Columbia and Imperial College London.</p>
+        </section>
+      </div>
+    </header>
+    <section class="section" id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">News</h2>
       <ul class="news-list">
-        <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.32780">C3H</a>, accepted at <strong>NeurIPS 2026 (Poster)</strong>, is now available on arXiv.</span></li>
-        <li><time datetime="2026-09">Sep 2026</time><span>Our paper <a href="https://arxiv.org/abs/2609.38270">VirusCascade</a> was accepted at <strong>NDSS 2027</strong>.</span></li>
-        <li><time datetime="2026-07">Jul 2026</time><span><a href="https://proceedings.mlr.press/v306/guan26b.html">VENOMREC</a> was published in the proceedings of <strong>ICML 2026</strong>.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.32780">C3H</a>, our first-author paper accepted at <strong>NeurIPS 2026</strong>, is now on arXiv.</span></li>
+        <li><time datetime="2026-09">Sep 2026</time><span><a href="https://arxiv.org/abs/2609.38270">VirusCascade</a> was accepted at <strong>NDSS 2027</strong>.</span></li>
+        <li><time datetime="2026-07">Jul 2026</time><span><a href="https://proceedings.mlr.press/v306/guan26b.html">VENOMREC</a>, our first-author paper at <strong>ICML 2026</strong>.</span></li>
       </ul>
     </section>
-
-    <section class="homepage-section" id="education" aria-labelledby="education-heading">
-      <h2 id="education-heading">Education</h2>
-      <ul class="history-list">
-        <li>
-          <div><h3><a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></h3><p>Ph.D. Student &middot; Singapore</p></div>
-          <span class="period">2024 &ndash; Present</span>
-        </li>
-        <li>
-          <div><h3><a href="https://www.ubc.ca/">The University of British Columbia</a></h3><p>Master's degree &middot; Canada</p></div>
-        </li>
-        <li>
-          <div><h3><a href="https://www.imperial.ac.uk/">Imperial College London</a></h3><p>Bachelor's degree &middot; United Kingdom</p></div>
-        </li>
-      </ul>
-      <!-- Add confirmed degree subjects and graduation years later. -->
-    </section>
-
-    <section class="homepage-section" id="experience" aria-labelledby="experience-heading">
-      <h2 id="experience-heading">Work Experience</h2>
-      <!-- Initial entries based on a publicly indexed professional directory; verify titles and dates with the owner. -->
-      <ul class="history-list">
-        <li>
-          <div><h3>Tencent</h3><p>Research Associate</p></div>
-          <span class="period">2023 &ndash; 2024</span>
-        </li>
-        <li>
-          <div><h3>Realtor.com</h3><p>Software Engineer</p></div>
-          <span class="period">2022</span>
-        </li>
-      </ul>
-    </section>
-
-    <section class="homepage-section" id="publications" aria-labelledby="publications-heading">
-      <div class="section-heading">
-        <h2 id="publications-heading">Selected Publications</h2>
-        <a href="https://scholar.google.com/citations?user=cMJEfBsAAAAJ&amp;hl=en">Google Scholar &rarr;</a>
+    <div class="section history">
+      <section id="education" aria-labelledby="education-heading">
+        <h2 id="education-heading">Education</h2>
+        <ul class="history-list">
+          <li><div class="logo has-image"><span class="fallback">NTU</span><img src="https://yuronghaoa.github.io/yuronghaoA/files/NTU.png" alt="" loading="lazy" onerror="this.style.display='none'"></div><div><h3><a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></h3><p>Ph.D. &middot; Singapore &middot; 2024 &ndash; Present</p></div></li>
+          <li><div class="logo has-image"><span class="fallback">UBC</span><img src="https://upload.wikimedia.org/wikipedia/commons/7/73/British_columbia_ca_univ_logo.svg" alt="" loading="lazy" onerror="this.style.display='none'"></div><div><h3><a href="https://www.ubc.ca/">University of British Columbia</a></h3><p>Master's degree &middot; Canada</p></div></li>
+          <li><div class="logo has-image"><span class="fallback">Imperial</span><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Imperial_College_London_new_logo.png/960px-Imperial_College_London_new_logo.png" alt="" loading="lazy" onerror="this.style.display='none'"></div><div><h3><a href="https://www.imperial.ac.uk/">Imperial College London</a></h3><p>Bachelor's degree &middot; United Kingdom</p></div></li>
+        </ul>
+      </section>
+      <section id="experience" aria-labelledby="experience-heading">
+        <h2 id="experience-heading">Work Experience</h2>
+        <!-- Existing employment details retained pending owner confirmation. -->
+        <ul class="history-list">
+          <li><div class="logo"><span class="fallback">Tencent</span></div><div><h3>Tencent</h3><p>Research Associate &middot; 2023 &ndash; 2024</p></div></li>
+          <li><div class="logo"><span class="fallback">Realtor.com</span></div><div><h3>Realtor.com</h3><p>Software Engineer &middot; 2022</p></div></li>
+        </ul>
+      </section>
+    </div>
+    <section class="section" id="publications" aria-labelledby="pub-heading">
+      <div class="section-header">
+        <h2 id="pub-heading">Selected Publications</h2>
+        <a href="https://scholar.google.com/citations?user=cMJEfBsAAAAJ&amp;hl=en">Full list on Google Scholar &rarr;</a>
       </div>
-      <!-- Selected first-author papers first, followed by collaborative work. -->
-      <ol class="publication-list">
+      <!-- First-author work first. Thumbnails show figures from our published papers. C3H and VirusCascade images currently reference coauthor Yurong Hao's public project assets. -->
+      <ol class="pub-list">
         <li>
-          <div class="venue">NeurIPS 2026<small>Poster</small></div>
+          <a class="paper-figure" href="https://openreview.net/forum?id=QEtoKLRzjN" aria-label="Read C3H"><img src="https://yuronghaoa.github.io/yuronghaoA/assets/papers/C3H.png" alt="C3H paper figure" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span>C3H</span></a>
           <article>
+            <div class="venue">NeurIPS 2026 &middot; Poster</div>
             <h3><a href="https://openreview.net/forum?id=QEtoKLRzjN">C3H: Compression-to-Consensus Criteria Hijacking in Multimodal LLM Recommender Systems</a></h3>
             <p class="authors"><strong>Guowei Guan</strong>, Yurong Hao, Jiaming Zhang, Fuyao Zhang, Wei Yang Bryan Lim</p>
+            <p class="summary">Investigating vulnerabilities in multimodal ranking decisions at inference time.</p>
             <div class="paper-links"><a href="https://openreview.net/forum?id=QEtoKLRzjN">Paper</a><a href="https://arxiv.org/abs/2611.32780">arXiv</a><a href="https://github.com/GuoweiGuan666/C3H">Project</a></div>
           </article>
         </li>
         <li>
-          <div class="venue">ICML 2026</div>
+          <a class="paper-figure" href="https://proceedings.mlr.press/v306/guan26b.html" aria-label="Read VENOMREC"><img src="https://raw.githubusercontent.com/GuoweiGuan666/VenomRec/main/venomrec_overview.PNG" alt="VENOMREC paper figure" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span>VENOMREC</span></a>
           <article>
+            <div class="venue">ICML 2026</div>
             <h3><a href="https://proceedings.mlr.press/v306/guan26b.html">VENOMREC: Cross-Modal Interactive Poisoning for Targeted Promotion in Multimodal LLM Recommender Systems</a></h3>
             <p class="authors"><strong>Guowei Guan</strong>, Yurong Hao, Jiaming Zhang, Tiantong Wu, Fuyao Zhang, Tianxiang Chen, Longtao Huang, Cyril Leung, Wei Yang Bryan Lim</p>
+            <p class="summary">Examining cross-modal poisoning risks during the training of multimodal recommenders.</p>
             <div class="paper-links"><a href="https://proceedings.mlr.press/v306/guan26b.html">Paper</a><a href="https://arxiv.org/abs/2602.06409">arXiv</a><a href="https://github.com/GuoweiGuan666/VenomRec">Code</a></div>
           </article>
         </li>
         <li>
-          <div class="venue">NDSS 2027<small>Accepted</small></div>
+          <a class="paper-figure" href="https://arxiv.org/abs/2609.38270" aria-label="Read VirusCascade"><img src="https://yuronghaoa.github.io/yuronghaoA/assets/papers/VirusCascade.png" alt="VirusCascade paper figure" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span>VirusCascade</span></a>
           <article>
+            <div class="venue">NDSS 2027</div>
             <h3><a href="https://arxiv.org/abs/2609.38270">VirusCascade: Hijacking Collaborative Reflection in LLM-Powered Recommender Agents</a></h3>
             <p class="authors">Yurong Hao, Wen Zhou, <strong>Guowei Guan</strong>, Tiantong Wu, Fuyao Zhang, Wei Yang Bryan Lim</p>
-            <div class="paper-links"><a href="https://arxiv.org/abs/2609.38270">arXiv</a></div>
+            <p class="summary">Studying security risks arising from collaborative reflection in recommender agents.</p>
+            <div class="paper-links"><a href="https://arxiv.org/abs/2609.38270">Paper</a></div>
           </article>
         </li>
       </ol>
     </section>
-
-    <!-- Future sections: Research Map and Footprints. -->
-
-
+    <!-- Research Map and Footprints can be added here after the owner confirms their content. -->
+    <footer><span>&copy; Guowei Guan</span><a href="#about">Back to top &uarr;</a></footer>
   </main>
-
-  <footer><div class="container">© Guowei Guan</div></footer>
   <script>
-    const root = document.documentElement;
-    const toggle = document.getElementById("theme-toggle");
-    function syncTheme() {
-      const dark = root.dataset.theme === "dark";
-      toggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
-      document.querySelector('meta[name="theme-color"]').content = dark ? "#1c1c1d" : "#ffffff";
-    }
-    toggle.addEventListener("click", () => {
-      root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
-      try { localStorage.setItem("homepage-theme", root.dataset.theme); } catch (_) {}
-      syncTheme();
-    });
+    const root=document.documentElement;
+    const toggle=document.getElementById("theme-toggle");
+    function syncTheme(){const dark=root.dataset.theme==="dark";toggle.setAttribute("aria-label",dark?"Switch to light mode":"Switch to dark mode");document.querySelector('meta[name="theme-color"]').content=dark?"#181c21":"#ffffff"}
+    toggle.addEventListener("click",()=>{root.dataset.theme=root.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("homepage-theme",root.dataset.theme)}catch(e){}syncTheme()});
     syncTheme();
   </script>
 </body>
