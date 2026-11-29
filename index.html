@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Guowei Guan, PhD student at Nanyang Technological University, researching AI security and multimodal intelligence.">
   <meta name="theme-color" content="#ffffff">
-  <title>Guowei Guan | Academic Homepage</title>
+  <title>Guowei Guan (管国威) | Academic Homepage</title>
   <script>try{if(localStorage.getItem("homepage-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
   <style>
     :root{color-scheme:light;--bg:#fff;--ink:#20252b;--muted:#646e78;--navy:#173b59;--link:#215e90;--line:#e1e5e9;--soft:#f5f7f9;--figure:#fff;--venue:#a13c2d;--hover:#eef3f7}
@@ -20,7 +20,7 @@
     .wrap{width:min(1040px,calc(100% - 64px));margin-inline:auto}
     .site-header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
     .top-nav{display:flex;align-items:center;justify-content:space-between;min-height:62px;gap:24px}
-    .brand{font-size:16px;font-weight:700;letter-spacing:-.25px;color:var(--navy);white-space:nowrap}
+    .brand{font-size:16px;font-weight:400;letter-spacing:-.25px;color:var(--navy);white-space:nowrap}
     .nav-links{display:flex;align-items:center;gap:25px}
     .nav-links a{font-size:13px;font-weight:500;color:var(--muted)}
     .nav-links a:hover{color:var(--link)}
@@ -34,7 +34,8 @@
     .portrait{width:186px;aspect-ratio:1;position:relative;display:grid;place-items:center;background:var(--soft);border-radius:8px;overflow:hidden;font-size:38px;color:var(--muted);border:1px solid var(--line)}
     .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
     .identity{min-width:0}
-    h1{color:var(--navy);font-size:clamp(35px,5vw,46px);line-height:1.08;font-weight:730;letter-spacing:-1.5px;margin:0 0 9px}
+    h1{color:var(--navy);font-size:clamp(35px,5vw,46px);line-height:1.18;font-weight:400;letter-spacing:-.65px;margin:0 0 9px}
+    h1 span[lang="zh-CN"]{font-weight:400;letter-spacing:0;font-size:.72em;white-space:nowrap}
     .position{margin:0;font-size:16px;font-weight:500;line-height:1.5}
     .affiliation{margin:3px 0 0;color:var(--muted);font-size:14px}
     .profiles{display:flex;flex-wrap:wrap;align-items:center;gap:7px 19px;margin:14px 0 20px}
@@ -133,7 +134,7 @@
         <img src="assets/profile-original-crop.png" alt="Guowei Guan in the mountains" width="564" height="564" fetchpriority="high" onerror="this.hidden=true">
       </div>
       <div class="identity">
-        <h1>Guowei Guan</h1>
+        <h1>Guowei Guan <span lang="zh-CN">(管国威)</span></h1>
         <p class="position">Ph.D. Student, <a href="https://www.ntu.edu.sg/">Nanyang Technological University</a></p>
         <p class="affiliation">College of Computing and Data Science &middot; Singapore</p>
         <nav class="profiles" aria-label="Academic profiles">
@@ -181,7 +182,7 @@
         <h2 id="pub-heading">Selected Publications</h2>
         <a href="https://scholar.google.com/citations?user=cMJEfBsAAAAJ&amp;hl=en">Full list on Google Scholar &rarr;</a>
       </div>
-      <!-- Publications ordered by author position, then by recency for equal positions. The SynChain thumbnail is a text placeholder until a verified paper figure is available. -->
+      <!-- Publications ordered by author position, then by recency for equal positions. The SynChain thumbnail is Figure 1 from the paper, served by the public Lacuna figure mirror. -->
       <ol class="pub-list">
         <li>
           <a class="paper-figure" href="https://openreview.net/forum?id=QEtoKLRzjN" aria-label="Read C3H"><img src="https://yuronghaoa.github.io/yuronghaoA/assets/papers/C3H.png" alt="C3H paper figure" loading="lazy" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span>C3H</span></a>
@@ -224,7 +225,7 @@
           </article>
         </li>
         <li>
-          <a class="paper-figure text-figure" href="https://arxiv.org/abs/2608.06862" aria-label="Read SynChain"><span>SynChain<small>Computer-use agent security</small></span></a>
+          <a class="paper-figure" href="https://arxiv.org/abs/2608.06862" aria-label="Read SynChain"><img src="https://media.lacuna.tiptreesystems.com/online_lacuna/prod/figures/5d/31/5d312bd056e2da176b190d90007c428625d3a0f968b884466ba9ad83e194d08b.png" alt="SynChain Figure 1: overview of the research framework" loading="lazy" referrerpolicy="no-referrer" onerror="this.style.display='none';this.nextElementSibling.style.display='block'"><span>SynChain</span></a>
           <article>
             <div class="venue">arXiv 2026 &middot; Preprint</div>
             <h3><a href="https://arxiv.org/abs/2608.06862">SynChain: Inducing Computer-Use Agent Systems to Construct Their Own Attack Chains</a></h3>
