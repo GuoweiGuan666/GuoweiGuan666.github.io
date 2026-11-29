@@ -34,7 +34,7 @@
     .portrait{width:186px;aspect-ratio:1;position:relative;display:grid;place-items:center;background:var(--soft);border-radius:50%;overflow:hidden;font-size:38px;color:var(--muted);border:1px solid var(--line)}
     .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
     .identity{min-width:0}
-    h1{color:var(--navy);font-size:clamp(30px,4vw,38px);line-height:1.18;font-weight:400;letter-spacing:-.65px;margin:0 0 9px}
+    h1{color:var(--navy);font-size:clamp(28px,3.8vw,34px);line-height:1.18;font-weight:400;letter-spacing:-.65px;margin:0 0 9px}
     h1 span[lang="zh-CN"]{font-weight:400;letter-spacing:0;font-size:.72em;white-space:nowrap}
     .position{margin:0;font-size:16px;font-weight:500;line-height:1.5}
     .affiliation{margin:3px 0 0;color:var(--muted);font-size:14px}
@@ -77,6 +77,13 @@
     .authors strong{color:var(--ink);font-weight:700}
     .summary{font-size:13px;line-height:1.55;margin:0 0 8px;color:var(--muted)}
     .paper-links{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:13px;font-weight:600}
+    .research-tags{display:flex;flex-wrap:wrap;gap:5px 7px;margin-top:9px}
+    .research-tag{display:inline-block;border:1px solid var(--line);border-radius:4px;padding:2px 7px;font-size:11.5px;font-weight:500;line-height:1.45;background:var(--soft);color:var(--muted)}
+    .talk-list{list-style:none;margin:0;padding:0}
+    .talk-list li{display:grid;grid-template-columns:94px minmax(0,1fr);gap:17px;align-items:baseline;padding:5px 0}
+    .talk-list time{color:var(--muted);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+    .talk-list p,.service-line{margin:0}
+    .talk-location{display:block;color:var(--muted);font-size:13px;margin-top:3px}
     footer{border-top:1px solid var(--line);color:var(--muted);font-size:12px;padding:18px 0 26px;display:flex;justify-content:space-between;gap:14px}
     @media(max-width:760px){
       .wrap{width:calc(100% - 36px)}
@@ -96,12 +103,13 @@
       .nav-links{gap:11px}
       .intro{grid-template-columns:1fr;gap:19px}
       .portrait{width:146px}
-      h1{font-size:30px}
+      h1{font-size:28px}
       .profiles{margin-bottom:17px}
       .history{grid-template-columns:1fr;gap:22px}
       .history-list li{min-height:48px}
       .news-list li{grid-template-columns:75px minmax(0,1fr);gap:10px}
-      .news-list time{font-size:12px}
+      .news-list time,.talk-list time{font-size:12px}
+      .talk-list li{grid-template-columns:75px minmax(0,1fr);gap:10px}
       .pub-list li{grid-template-columns:1fr;gap:12px}
       .paper-figure{width:min(100%,270px);min-height:0}
       .section{padding:20px 0 24px}
@@ -144,7 +152,7 @@
         </nav>
         <section class="about" id="about" aria-labelledby="about-heading">
           <h2 id="about-heading">About Me</h2>
-          <p>I am a Ph.D. candidate at <a href="https://www.ntu.edu.sg/">Nanyang Technological University (NTU)</a>, advised by <a href="https://sites.google.com/view/wyb">Prof. Wei Yang Bryan Lim</a>. I received my M.Eng. in Electrical and Computer Engineering from the <a href="https://www.ubc.ca/">University of British Columbia (UBC)</a> and my B.Eng. in Electrical and Electronic Engineering from <a href="https://www.imperial.ac.uk/">Imperial College London</a>.</p>
+          <p>I am a Ph.D. candidate at <a href="https://www.ntu.edu.sg/">Nanyang Technological University (NTU)</a>, advised by <a href="https://sites.google.com/view/wyb">Prof. Wei Yang Bryan Lim</a>. I received my M.Eng. in Electrical and Computer Engineering from the <a href="https://www.ubc.ca/">University of British Columbia (UBC)</a> and my B.Eng. in Electrical and Electronic Engineering from <a href="https://www.imperial.ac.uk/">Imperial College London</a>. I previously worked as a Research Associate at <a href="https://www.tencent.com/en-us/">Tencent</a>.</p>
           <p>My research focuses on <strong>AI security and trustworthy multimodal intelligence</strong>, particularly the vulnerabilities and robustness of multimodal LLMs and recommender systems.</p>
         </section>
       </div>
@@ -152,7 +160,7 @@
     <section class="section" id="news" aria-labelledby="news-heading">
       <h2 id="news-heading">News</h2>
       <ul class="news-list">
-        <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.32780">C3H</a> (first author), accepted at <strong>NeurIPS 2026</strong>, is now available on arXiv.</span></li>
+        <li><time datetime="2026-11">Nov 2026</time><span><a href="https://arxiv.org/abs/2611.32780">C3H</a> (first author) was accepted at <strong>NeurIPS 2026</strong>.</span></li>
         <li><time datetime="2026-09">Sep 2026</time><span><a href="https://arxiv.org/abs/2609.38270">VirusCascade</a> was accepted at <strong>NDSS 2027</strong>.</span></li>
         <li><time datetime="2026-07">Jul 2026</time><span><a href="https://proceedings.mlr.press/v306/guan26b.html">VENOMREC</a> (first author) was published at <strong>ICML 2026</strong>.</span></li>
         <li><time datetime="2026-06">Jun 2026</time><span><a href="https://arxiv.org/abs/2511.13248">DualTAP</a> was accepted at <strong>ECCV 2026</strong>.</span></li>
@@ -192,6 +200,7 @@
             <p class="authors"><strong>Guowei Guan</strong>, Yurong Hao, Jiaming Zhang, Fuyao Zhang, Wei Yang Bryan Lim</p>
             <p class="summary">Investigating vulnerabilities in multimodal ranking decisions at inference time.</p>
             <div class="paper-links"><a href="https://openreview.net/forum?id=QEtoKLRzjN">Paper</a><a href="https://arxiv.org/abs/2611.32780">arXiv</a><a href="https://github.com/GuoweiGuan666/C3H">Project</a></div>
+            <div class="research-tags" aria-label="Research topics"><span class="research-tag">Criteria Hijacking</span><span class="research-tag">Inference-Time Attacks</span><span class="research-tag">MLLM Recommender Systems</span></div>
           </article>
         </li>
         <li>
@@ -202,6 +211,7 @@
             <p class="authors"><strong>Guowei Guan</strong>, Yurong Hao, Jiaming Zhang, Tiantong Wu, Fuyao Zhang, Tianxiang Chen, Longtao Huang, Cyril Leung, Wei Yang Bryan Lim</p>
             <p class="summary">Examining cross-modal poisoning risks during the training of multimodal recommenders.</p>
             <div class="paper-links"><a href="https://proceedings.mlr.press/v306/guan26b.html">Paper</a><a href="https://arxiv.org/abs/2602.06409">arXiv</a><a href="https://github.com/GuoweiGuan666/VenomRec">Code</a></div>
+            <div class="research-tags" aria-label="Research topics"><span class="research-tag">Cross-Modal Poisoning</span><span class="research-tag">Training-Time Attacks</span><span class="research-tag">MLLM Recommender Systems</span></div>
           </article>
         </li>
         <li>
@@ -212,6 +222,7 @@
             <p class="authors">Yurong Hao, Wen Zhou, <strong>Guowei Guan</strong>, Tiantong Wu, Fuyao Zhang, Wei Yang Bryan Lim</p>
             <p class="summary">Studying security risks arising from collaborative reflection in recommender agents.</p>
             <div class="paper-links"><a href="https://arxiv.org/abs/2609.38270">Paper</a></div>
+            <div class="research-tags" aria-label="Research topics"><span class="research-tag">Memory Poisoning</span><span class="research-tag">Agentic Recommender Systems</span></div>
           </article>
         </li>
         <li>
@@ -222,6 +233,7 @@
             <p class="authors">Fuyao Zhang, Jiaming Zhang, Che Wang, Xiongtao Sun, Yurong Hao, <strong>Guowei Guan</strong>, Wenjie Li, Longtao Huang, Wei Yang Bryan Lim</p>
             <p class="summary">Protecting sensitive information in mobile-agent screenshots while preserving task utility.</p>
             <div class="paper-links"><a href="https://arxiv.org/abs/2511.13248">Paper</a><a href="https://github.com/fyzhang1/DualTAP">Code</a></div>
+            <div class="research-tags" aria-label="Research topics"><span class="research-tag">Mobile Agent Security</span><span class="research-tag">Privacy Protection</span><span class="research-tag">Adversarial Perturbations</span></div>
           </article>
         </li>
         <li>
@@ -232,6 +244,7 @@
             <p class="authors">Fuyao Zhang, Wenwen He, Jiaming Zhang, Yurong Hao, Xuan Wang, <strong>Guowei Guan</strong>, Che Wang, Longtao Huang, Wei Yang Bryan Lim</p>
             <p class="summary">Improving omni-modal GUI agents through step-adaptive evidence selection while preserving the frozen backbone.</p>
             <div class="paper-links"><a href="https://arxiv.org/abs/2610.26203">Paper</a><a href="https://fyzhang1.github.io/FocusGUI/">Project</a><a href="https://github.com/fyzhang1/FocusGUI">Code</a></div>
+            <div class="research-tags" aria-label="Research topics"><span class="research-tag">Omni-Modal GUI Agents</span><span class="research-tag">Focused Perception</span></div>
           </article>
         </li>
         <li>
@@ -242,6 +255,7 @@
             <p class="authors">Fuyao Zhang, Jiaming Zhang, Che Wang, Boyang Chen, Yurong Hao, Xiongtao Sun, <strong>Guowei Guan</strong>, Blaise Delattre, Yang Cao, Wei Yang Bryan Lim</p>
             <p class="summary">Investigating persistent security risks in computer-use agents across workflows.</p>
             <div class="paper-links"><a href="https://arxiv.org/abs/2608.06862">Paper</a></div>
+            <div class="research-tags" aria-label="Research topics"><span class="research-tag">Computer-Use Agent Security</span><span class="research-tag">Persistent Attacks</span></div>
           </article>
         </li>
         <li>
@@ -265,9 +279,24 @@
             <p class="authors">Yixiao Wang, Zhe Li, <strong>Guowei Guan</strong>, Yipin Sun, Chunyu Wang, Hamid Reza Tohidypour, Panos Nasiopoulos, Victor C. M. Leung</p>
             <p class="summary">Balancing driver distraction and emotion recognition using a weighted multi-task vision transformer and complementary camera views.</p>
             <div class="paper-links"><a href="https://doi.org/10.1109/ICNC59896.2024.10556150">Paper</a><a href="https://www.conf-icnc.org/2024/papers/p152-wang.pdf">PDF</a></div>
+            <div class="research-tags" aria-label="Research topics"><span class="research-tag">Vision Transformers</span><span class="research-tag">Multi-Task Learning</span><span class="research-tag">Driver Monitoring</span></div>
           </article>
         </li>
       </ol>
+    </section>
+    <section class="section" id="talks" aria-labelledby="talks-heading">
+      <h2 id="talks-heading">Invited Talks</h2>
+      <ul class="talk-list">
+        <li>
+          <time datetime="2025-11">Nov 2025</time>
+          <div><p>Security and Privacy in Personalised AI: From Federated to Multimodal LLM-based Recommender Systems</p><span class="talk-location"><strong>Institute of Science Tokyo</strong>, Tokyo, Japan.</span></div>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-heading">
+      <h2 id="services-heading">Academic Services</h2>
+      <p class="service-line">Conference Reviewer: <a href="https://iclr.cc/">ICLR 2027</a></p>
     </section>
     <!-- Research Map and Footprints can be added here after the owner confirms their content. -->
     <footer><span>&copy; Guowei Guan</span><a href="#about">Back to top &uarr;</a></footer>
